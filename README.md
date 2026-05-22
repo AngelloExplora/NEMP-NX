@@ -6,7 +6,7 @@ Pack personalizado para Nintendo Switch, mantenido por **AngelloExplora**.
 
 - Sistema base: **22.0.1**
 - Paquete: **NEMP NX.zip**
-- Estado: version final
+- Estado: version final actualizada con archivos nuevos desde `NeXT.zip`
 
 ## Archivo final
 
@@ -14,11 +14,11 @@ Pack personalizado para Nintendo Switch, mantenido por **AngelloExplora**.
 D:\ANGELLO COSAS\03_NINTENDO\NEMP NX\sistema\22.0.1\NEMP NX.zip
 ```
 
-- Tamano: **102,125,633 bytes**
+- Tamano: **101,616,703 bytes**
 - SHA256:
 
 ```text
-6FD4A1C586DC39850F27E7CB70DCBE12EC983A4002B5A13C59229093FA6D44E9
+33E01A26E7E12480A8E11BD2D2BEB5052B3689E2DFAA069A0439ECC31BFFE92E
 ```
 
 ## Que incluye
@@ -34,13 +34,15 @@ D:\ANGELLO COSAS\03_NINTENDO\NEMP NX\sistema\22.0.1\NEMP NX.zip
 
 ## Personalizacion incluida
 
+- Archivos base reemplazados desde `NeXT.zip`
 - Menu principal: **NEMP-NX Boot Menu**
 - Entrada CFW: **MODO MAGICO**
 - Entrada Stock: **MODO Stock**
-- Carpeta `SD/NEXT/` eliminada/renombrada a `SD/NEMP NX/`
+- Carpeta `SD/NEXT/` renombrada a `SD/NEMP NX/`
 - Incluye `SD/payload.bin`
 - Incluye `SD/bootloader/hekate_ipl.ini`
 - Incluye `SD/bootloader/ini/Tools.ini`
+- Incluye `README_NEMP-NX.txt` dentro del ZIP
 
 ## Instalacion
 
